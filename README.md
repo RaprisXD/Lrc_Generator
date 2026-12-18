@@ -51,6 +51,10 @@ termux-setup-storage
 ```
 Tekan **Izinkan / Allow** saat muncul permintaan izin di layar HP agar skrip dapat membaca file lagu/lirik dan menyimpan file `.lrc` ke folder `Download`.
 
+### 4. Install script
+```bash
+git clone https://github.com/RaprisXD/Lrc_Generator
+```
 
 ## Cara Menjalankan
 
